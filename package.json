@@ -42,10 +42,10 @@
 		"@actions/tool-cache": "^2.0.1"
 	},
 	"devDependencies": {
-		"@babel/core": "^7.28.0",
-		"@babel/eslint-parser": "^7.28.0",
-		"@babel/preset-env": "^7.28.0",
-		"@vercel/ncc": "^0.38.3",
-		"prettier": "^3.6.2"
+		"@babel/core": "^7.28.5",
+		"@babel/eslint-parser": "^7.28.5",
+		"@babel/preset-env": "^7.28.5",
+		"@vercel/ncc": "^0.38.4",
+		"prettier": "^3.7.3"
 	}
 }
