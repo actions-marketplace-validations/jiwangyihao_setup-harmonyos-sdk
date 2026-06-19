@@ -45,7 +45,7 @@
 		"@babel/core": "^7.28.0",
 		"@babel/eslint-parser": "^7.28.0",
 		"@babel/preset-env": "^7.28.0",
-		"@vercel/ncc": "^0.38.3",
-		"prettier": "^3.6.2"
+		"@vercel/ncc": "^0.44.0",
+		"prettier": "^3.8.4"
 	}
 }
